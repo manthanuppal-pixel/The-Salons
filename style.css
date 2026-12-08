@@ -1,0 +1,464 @@
+/*
+=========================================================
+THE SALON - COLOR PALETTE & DESIGN SYSTEM
+- Main Brand Color: #111111 (Charcoal Black - matches logo)
+- Accent Color: #B8860B (Warm Gold - professional salon luxury)
+- Neutral Background: #FAF9F6 (Soft Ivory)
+- Surface / Card Background: #FFFFFF (Pure White)
+- Body Text Color: #222222 (Dark Charcoal for high contrast)
+=========================================================
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #FAF9F6;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #111111;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 14px;
+    max-width: 60ch;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: #111111;
+    text-decoration: none;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Sticky Header & Navigation */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #111111;
+    border-bottom: 2px solid #B8860B;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.brand-logo {
+    width: 120px;
+    height: auto;
+}
+
+.menu-toggle {
+    background-color: #B8860B;
+    color: #111111;
+    border: none;
+    padding: 10px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.nav-menu {
+    display: none;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.nav-menu.open {
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-link {
+    display: block;
+    color: #FFFFFF;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #B8860B;
+    color: #111111;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #111111;
+    color: #FFFFFF;
+    padding: 64px 0;
+}
+
+.hero-title {
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+
+.hero-subtitle {
+    color: #EAEAEA;
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Page Banner */
+.page-banner {
+    background-color: #111111;
+    color: #FFFFFF;
+    padding: 44px 0;
+}
+
+.page-banner h1 {
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #EAEAEA;
+    margin-bottom: 0;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    border: 2px solid #B8860B;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #B8860B;
+    color: #111111;
+}
+
+.btn-primary:hover {
+    background-color: #9A7009;
+    border-color: #9A7009;
+    color: #FFFFFF;
+}
+
+.btn-secondary {
+    background-color: #FFFFFF;
+    color: #111111;
+}
+
+.btn-secondary:hover {
+    background-color: #B8860B;
+    color: #111111;
+}
+
+/* Sections & Grid */
+.section {
+    padding: 52px 0;
+}
+
+.section-alt {
+    background-color: #F1EFEA;
+}
+
+.section-title {
+    margin-bottom: 8px;
+}
+
+.section-intro {
+    margin-bottom: 28px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border-radius: 6px;
+    border: 1px solid #E2DFD7;
+}
+
+.card:hover {
+    border-color: #B8860B;
+}
+
+.price-tag {
+    font-weight: bold;
+    color: #8A6408;
+    margin-bottom: 0;
+}
+
+.center-action {
+    margin-top: 28px;
+}
+
+/* Split Layout & Info Boxes */
+.split-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.info-box,
+.form-box {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border-radius: 6px;
+    border: 1px solid #E2DFD7;
+}
+
+.feature-list {
+    padding-left: 20px;
+}
+
+.feature-list li {
+    margin-bottom: 8px;
+}
+
+.text-link {
+    color: #8A6408;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Testimonials */
+.quote-text {
+    font-style: italic;
+}
+
+.quote-author {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* Services Page Filter & Tables */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.filter-btn {
+    padding: 10px 16px;
+    font-size: 16px;
+    background-color: #FFFFFF;
+    color: #111111;
+    border: 1px solid #111111;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #111111;
+    color: #FFFFFF;
+}
+
+.service-category {
+    margin-bottom: 36px;
+}
+
+.service-category.hidden {
+    display: none;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+.price-table th,
+.price-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border: 1px solid #E2DFD7;
+}
+
+.price-table th {
+    background-color: #111111;
+    color: #FFFFFF;
+}
+
+/* Contact Form */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #BDB8AC;
+    border-radius: 4px;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.radio-group label {
+    font-weight: normal;
+}
+
+.form-feedback {
+    font-weight: bold;
+    color: #8A6408;
+}
+
+/* Sticky Quick CTA */
+.sticky-cta {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    z-index: 90;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #111111;
+    color: #EAEAEA;
+    padding: 44px 0 72px 0;
+    border-top: 3px solid #B8860B;
+}
+
+.site-footer h3 {
+    color: #FFFFFF;
+}
+
+.footer-logo {
+    margin-bottom: 12px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #EAEAEA;
+}
+
+.footer-links a:hover {
+    color: #B8860B;
+}
+
+/* Tablet Breakpoint (min-width: 768px) */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 44px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-menu {
+        display: block;
+        width: auto;
+        margin-top: 0;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: 16px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .split-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Desktop Breakpoint (min-width: 1024px) */
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
